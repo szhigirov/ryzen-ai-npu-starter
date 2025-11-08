@@ -1,0 +1,10 @@
+
+torch>=2.3
+torchvision>=0.18
+onnx>=1.16
+onnxruntime>=1.18
+onnxruntime-tools>=1.7
+numpy>=1.26
+Pillow>=10.3
+tqdm>=4.66
+colorama>=0.4
